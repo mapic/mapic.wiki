@@ -39,7 +39,7 @@ When tile requests are sent from the web-clients, they are routed from the nginx
 - The `/14/8711/4600` path allocates the [tile coordinates](http://www.maptiler.org/google-maps-coordinates-tile-bounds-projection/).
 - Finally the `access_token` defines the access restrictions any given user has for a certain piece of data.
 
-### Rendering
+#### Rendering
 Tiles are created on the server by pulling data from the PostGIS database, rendered with a stylesheet with Mapnik, then optimized and returned to the client. The processing of tiles are done across as many CPU's as the system has available, and render times are dependent on the amount of data pulled from PostGIS. Rasters and polygons are rendered incredibly fast, usually `20-100ms`.
 
 In addition, tiles that have already been rendered, and whose styling has not changed, are cached and served immediately, giving request-times below `20ms`.
