@@ -1,5 +1,3 @@
-Mapic Technical Overview
----------
 
 ### Docker
 
