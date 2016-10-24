@@ -1,1 +1,1 @@
-Welcome to the dockerized wiki!
+Welcome to the Mapic wiki!
