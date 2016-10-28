@@ -51,10 +51,10 @@ Like so:
 
 
 ## Set layer active by default
-**To set layer to be active by default:**  
-1. Click the "Data" tab.
-2. Click the circle icon to the left of the layer you want to be active by default.
-3. Reload to see the active layer.  
+**To set layer to be active by default:**   
+1. Click the "Data" tab.  
+2. Click the circle icon to the left of the layer you want to be active by default.  
+3. Reload to see the active layer.   
 
 Like so:  
 ![](https://cloud.githubusercontent.com/assets/2197944/19805423/9d00bde2-9d14-11e6-9936-d58e753e6dc9.gif)
