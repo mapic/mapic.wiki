@@ -2,6 +2,8 @@
 - Create project
 - Upload data
 - Style data (points)
+- Set default map position
+- Set layers active by default
 
 
 ## Create project
@@ -36,3 +38,13 @@ Like so:
 
 Like so: 
 ![](https://cloud.githubusercontent.com/assets/2197944/19775230/0dee749a-9c70-11e6-8519-52524355566b.gif)
+
+
+## Set map position
+**To set the default map position:**  
+1. Click "Options" tab on top of page
+2. Click "Set position" button to set default view to current view.
+3. Reload page to see new default position.  
+ 
+Like so:
+![](https://cloud.githubusercontent.com/assets/2197944/19805371/4aec1150-9d14-11e6-997d-4b7214707438.gif)
