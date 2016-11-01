@@ -1,37 +1,17 @@
-## Backing up Docker Volumes
-Use Dockup: https://hub.docker.com/r/dockercloud/dockup/
+## Docker Volumes
+We've created a script for automatically pushing your `volume` containers to Amazon S3. 
 
-## Script draft
 ```bash
-#!/bin/bash
+cd scripts # from mapic root
 
-# script for backup up containers to Amazon AWS S3
+# edit your Amazon S3 credentials
+cp aws.template.json aws.ignore.json
+nano aws.ignore.json # add creds
 
-# aws credentials
-AWS_ACCESS_KEY_ID=<AWS_ACCESS_KEY_ID>
-AWS_SECRET_ACCESS_KEY=<AWS_SECRET_ACCESS_KEY>
-AWS_DEFAULT_REGION=eu-west-1
-AWS_BUCKET_NAME=mapic-io
+# ensure MAPIC_DOMAIN environment variable is set
+echo $MAPIC_DOMAIN # should print localhost or your domain
 
-# backup options
-BACKUP_NAME=data_store
-BACKUP_PATH=/data
-VOLUME=data_store_globesar
-RESTORE=false
-
-# backup volumes and upload to s3
-docker run \
-    --rm \
-    -e "AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID" \
-    -e "AWS_SECRET_ACCESS_KEY=$AWS_SECRET_ACCESS_KEY" \
-    -e "AWS_DEFAULT_REGION=$AWS_DEFAULT_REGION" \
-    -e "S3_BUCKET_NAME=$AWS_BUCKET_NAME" \
-    -e "BACKUP_NAME=$BACKUP_NAME" \
-    -e "PATHS_TO_BACKUP=$BACKUP_PATH" \
-    -e "RESTORE=$RESTORE" \
-    --volumes-from $VOLUME \
-    --name dockup tutum/dockup:latest
-
-
+# backup to S3
+./backup-docker-volumes-to-s3.js # this will dump contents of Docker volumes and push it to Amazon S3
 
 ```
