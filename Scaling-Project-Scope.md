@@ -1,11 +1,10 @@
-# Scope
-This document describes the scope of the [Scaling project](https://github.com/mapic/mapic/projects/2).
+This document describes the scope of the [Scaling project](https://github.com/mapic/mapic/projects/2). The project goal is a Minimum Viable Product, MVP. Things _outside_ the scope are listed at the bottom, and are not to be considered part of the MVP scope.
 
-### Scaling project, MVP.
-#### Goal: 
+## MVP 
+### Goal: 
 Scale raster tile processing across 3 nodes.
 
-#### Entails:
+### Entails:
 - [ ] Utilize more nodes (=servers/hardware) to host `mile` and `postgis` containers.
 - [ ]  Make containers standalone and agnostic.
 - [ ] Load-balancer which redirects tile requests to one of several `mile` containers. (`nginx -> load-balancer -> mile`)
@@ -24,7 +23,7 @@ Scale raster tile processing across 3 nodes.
 - [ ] Automate tile creation. Processing all zoom levels on request. 
 - [ ] MVP does not mean bugfree or optimized. 
 
-#### Schematic
+### Schematic
 What the server/docker infrastructure will look like in MVP:
 ![server-infrasctructure](https://cloud.githubusercontent.com/assets/2197944/26045359/1e1b2364-394a-11e7-90c4-6a8bc2c00848.png)
 
@@ -36,8 +35,8 @@ What the server/docker infrastructure will look like in MVP:
 > - _"Load-balancer" will probably be a standalone NodeJS proxy with knowledge of available resources._
 > 
 
-### Outside of Scaling MVP scope:
-This is NOT part of the scope, but put here for future reference.
+## Outside scope
+These points are NOT part of the MVP scope. They are listed here only for future reference.
 - [ ] Refactoring of databases (redis, mongo). Make all processes talk to one API. 
 - [ ] Refactoring of `mile` connections to redis/mongo/api.
 - [ ] Explore parallell reading from PostGIS (?). Currently reading with one thread. 
