@@ -1,0 +1,1 @@
+This document describes the scope of the [Chart project](https://github.com/mapic/mapic/projects/3).
