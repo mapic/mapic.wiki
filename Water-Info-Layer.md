@@ -15,4 +15,4 @@ The comma-separated values data must be in the following format:
 | 22/01/18      | 300.30        |  
 | 29/01/18      | 389.75        |  
 
-- Note that the "Value" column can be named anything, and this name will be present on the graph itself.  
+- Note that the "Value" column can be named anything, and this name will be the title of the graph itself.  
