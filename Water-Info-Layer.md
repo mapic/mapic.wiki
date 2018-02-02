@@ -16,4 +16,3 @@ The comma-separated values data must be in the following format:
 | 29/01/18      | 389.75        |  
 
 - Note that the "Value" column can be named anything, and this name will be present on the graph itself.  
-- Also note that the Date format is DD/MM/YY (not D/MM/YY).
