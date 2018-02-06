@@ -28,7 +28,7 @@ Create your own `snow-raster.json` file from [`snow-raster.template.json`](https
 ```
 
 ### Upload datasets  
-From the CLI, run the following command: 
+From the CLI, run the following command:   
 `mapic api upload snow snow-raster.json`
 
 This will do the following:  
