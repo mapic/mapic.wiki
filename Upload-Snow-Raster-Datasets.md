@@ -1,6 +1,6 @@
 ### Upload datasets
 
-Create your own `datacube.json` file from [`datacube.json.template`](https://github.com/mapic/sdk/blob/master/datasets/datacube.template.json):
+Create your own `snow-raster.json` file from [`snow-raster.json.template`](https://github.com/mapic/sdk/blob/master/datasets/datacube.template.json):
 
 ```javascript
 {
@@ -28,11 +28,12 @@ Create your own `datacube.json` file from [`datacube.json.template`](https://git
 ```
 
 **Then run script:**   
-`./upload_datacube.sh datacube.json`.
+`mapic api upload snow snow-raster.json`
 
 This will do the following:  
-1. Create a cube  
+1. Create a timeseries dataset (cube)
 2. Upload all rasters in folder  
-3. Add all rasters to cube  
+3. Add all rasters to timeseries
 4. Create a project  
-5. Add cube layer to project  
+5. Add the layer to project  
+
