@@ -1,4 +1,4 @@
-### Upload datasets
+### Edit dataset JSON file
 
 Create your own `snow-raster.json` file from [`snow-raster.json.template`](https://github.com/mapic/sdk/blob/master/datasets/datacube.template.json):
 
@@ -27,7 +27,7 @@ Create your own `snow-raster.json` file from [`snow-raster.json.template`](https
 }
 ```
 
-**Then run script:**   
+### Upload datasets  
 `mapic api upload snow snow-raster.json`
 
 This will do the following:  
