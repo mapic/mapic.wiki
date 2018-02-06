@@ -9,19 +9,31 @@ Create your own `snow-raster.json` file from [`snow-raster.template.json`](https
         "type" : "scf",
         "dateformat" : "YYYYMMDD"
     },
-    "datasets" : "/home/ftp/snow/datasets/2016/",
+    "datasets" : "/tmp/snow/datasets/2016_01/",
     "masks" : [
         {
             "title" : "hallingdal",
             "description" : "Nedbørsfelt: Hallingdalsvassdraget",
-            "geojson" : "/home/ftp/snow/masks/hallingdal/hallingdal.geojson",
-            "data" : "/home/ftp/snow/masks/hallingdal/hallingdal.scf.json"
+            "geojson" : "/tmp/snow/masks/hallingdal/hallingdal.geojson",
+            "data" : "/tmp/snow/masks/hallingdal/hallingdal.scf.json",
+            "meta" : {
+                "title" : "hallingdal",
+                "description" : "description",
+                "område" : "hallingdal",
+                "kraftverk" : "mår",
+                "feltnavn" : "aka title",
+                "areal" : "338.45 km2",
+                "årlig tilsig" : "323 mm"
+            }
         },
         {
             "title" : "rjukan",
             "description" : "Kraftverk",
-            "geojson" : "/home/ftp/snow/masks/rjukan/rjukan.union.geojson",
-            "data" : "/home/ftp/snow/masks/rjukan/rjukan.scf.json"
+            "geojson" : "/tmp/snow/masks/rjukan/rjukan.union.geojson",
+            "data" : "/tmp/snow/masks/rjukan/rjukan.scf.json",
+            "meta" : {
+                "title" : "rjukan"
+            }
         }
     ]
 }
