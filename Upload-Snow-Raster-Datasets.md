@@ -1,6 +1,6 @@
 ### Edit dataset JSON file
 
-Create your own `snow-raster.json` file from [`snow-raster.json.template`](https://github.com/mapic/sdk/blob/master/datasets/datacube.template.json):
+Create your own `snow-raster.json` file from [`snow-raster.template.json`](https://github.com/mapic/mapic/blob/master/cli/api/snow-raster.template.json):
 
 ```javascript
 {
