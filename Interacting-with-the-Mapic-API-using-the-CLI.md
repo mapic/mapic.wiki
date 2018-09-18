@@ -3,7 +3,7 @@ See this guide: https://github.com/mapic/mapic/wiki/Install-the-Mapic-CLI
 
 ## Use CLI to interact with API
 
-### Get list of available commands## 
+### Get list of available commands 
 ```bash
 # get help
 mapic api
@@ -27,6 +27,8 @@ Mapic API credentials:
 
 ```
 ### Authenticate with your Mapic API
+Before you can interact with the API, you must be authenticated to a certain Mapic server. You only need to do this once.
+
 ```bash
 # authenticate
 mapic api login --domain maps.mapic.io --email test@mapic.io --password horsebatterystaple
