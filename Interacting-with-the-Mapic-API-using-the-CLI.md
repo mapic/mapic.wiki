@@ -1,7 +1,7 @@
 ## Install the Mapic CLI
 See this guide: https://github.com/mapic/mapic/wiki/Install-the-Mapic-CLI
 
-## Use CLI to interact with API
+## Setup your Mapic API
 
 ### Get list of available commands 
 ```bash
@@ -42,3 +42,42 @@ Mapic API credentials:
   Email:      test@mapic.io
   Password:   horsebatterystaple
 ```
+
+## API Commands
+You can explore the Mapic CLI to find usage guide for the different API methods.
+
+### Users
+```bash
+# show help screen
+mapic api user
+```
+```bash
+
+Usage: mapic api user [OPTIONS]
+
+Options:
+  list        List registered users
+  create      Create user
+  rm          Remove user
+  super       Promote user to superadmin
+
+```
+
+### Projects
+```bash
+# show help screen
+mapic api project
+```
+```bash
+
+Usage: mapic api project COMMAND
+
+Commands:
+  create      Create new project
+  delete      Delete existing project
+  inspect     Inspect existing project
+  update      Update existing project
+
+```
+
+And so on...
