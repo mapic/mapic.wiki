@@ -103,3 +103,4 @@ API commands:
 
 
 ```
+The Mapic CLI is now installed, and can be accessed with the global `mapic` command.
