@@ -41,6 +41,9 @@ Before:
 
 ```
 
+### Using CLI
+If you're uploading datasets using the CLI, you can use this command:  `mapic api upload snow /your-folder/debug.dataset.json`.
+
 ## Add mask in GUI
 1. When you have created the layer using the API and the datasets have been uploaded and a new project created, you go to that project.
 2. You then click on the Settings Wheel on the layer, and `Edit Layer...`
