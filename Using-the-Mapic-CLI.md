@@ -1,8 +1,14 @@
 ## Install the Mapic CLI
 In order to interact with the Mapic API programmatically, you need to install the Mapic Command Line Interface. The CLI is compatible with Linux and OSX (and possibly with Windows), and depends on Docker and Git.
 
-See https://github.com/mapic/mapic/blob/master/cli/install/get-mapic-io.sh
+```bash
+# Download repo and install Mapic CLI
+git clone https://github.com/mapic/mapic.git
+cd mapic/cli 
+sudo bash mapic-cli.sh
+```
 
+## Usage
 ```bash
 
 Usage: mapic COMMAND
