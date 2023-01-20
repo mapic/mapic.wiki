@@ -1,3 +1,8 @@
+### Amazon AWS
+Mapic is built and hosted on Amazon AWS. 
+
+![Mapic Architecture v2](https://user-images.githubusercontent.com/2197944/213594686-af502891-d892-4826-bc96-a35e8db57c57.png)
+
 ### Docker
 
 Mapic is essentially built in modules. These modules are hosted in Docker containers on any given server. The whole of a standalone Mapic instance is made up of 9 code modules and 4 data storage modules, in total 13 Docker containers:  
