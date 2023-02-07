@@ -5,14 +5,14 @@ Mapic is built and hosted on Amazon AWS.
 
 ### Docker
 
-Mapic is essentially built in modules. These modules are hosted in Docker containers on any given server. The whole of a standalone Mapic instance is made up of 9 code modules and 4 data storage modules, in total 13 Docker containers:  
+Mapic is built in modules. These modules are hosted in Docker containers. The whole of a standalone Mapic instance is made up of 6 Docker containers and 4 Docker volumes.
 
 1. [NginX](https://www.nginx.com/) front-loader  
 2. [Mapic API & webserver](https://github.com/mapic/mapic) + shared storage  
 3. Mapic Tileserver (using Lambda) + shared storage  
 4. [PostGIS](http://postgis.net/) database + storage  
-5. Four [Redis](http://redis.io/) instances + storage  
-9. [MongoDB](https://www.mongodb.com/) + storage containing user/contact data  
+5. [Redis](http://redis.io/) instance + storage  
+6. [MongoDB](https://www.mongodb.com/) + storage containing user/contact data  
 
 ![mapic-tech-overview](https://cloud.githubusercontent.com/assets/2197944/17969973/d719efde-6ad4-11e6-85e9-b3af6a2be9e1.png)
 
