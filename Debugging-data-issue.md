@@ -247,7 +247,8 @@ END RequestId: 2f5ded43-4301-4265-bc88-386e0cb64f2c
 - Status: Shows up OK
 
 ### OGR info:
-```
+]
+```bash
 INFO: Open of `POINT.shp'
       using driver `ESRI Shapefile' successful.
 
