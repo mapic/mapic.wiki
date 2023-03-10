@@ -1,6 +1,5 @@
 # Troubleshooting missing tiles
 
-
 ## Layer 1: Akersvatn
 - Type: Points
 - Status: Working OK
@@ -107,6 +106,9 @@ END RequestId: 011f492e-228f-415f-ae70-ffb432323e87
 ```
 
 ## Layer 2: Flagler
+
+- Type: Points
+- Status: No data in tiles 
 
 ### OGR info:
 ```bash
