@@ -242,7 +242,7 @@ Buffer size: 116
 END RequestId: 2f5ded43-4301-4265-bc88-386e0cb64f2c
 ```
 
-## Layer 2
+## Layer 3: Africa points
 - Type: Points
 - Status: Shows up OK
 
