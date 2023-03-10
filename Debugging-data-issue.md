@@ -241,3 +241,36 @@ Key: raster_tile:layer_id-e3eeec0e-5055-4688-805e-ea1a287b2e76:13:2246:3383.png
 Buffer size: 116
 END RequestId: 2f5ded43-4301-4265-bc88-386e0cb64f2c
 ```
+
+## Layer 2
+- Type: Points
+- Status: Shows up OK
+
+### OGR info:
+```
+INFO: Open of `POINT.shp'
+      using driver `ESRI Shapefile' successful.
+
+Layer name: POINT
+Metadata:
+  DBF_DATE_LAST_UPDATE=2023-02-10
+Geometry: Point
+Feature Count: 7
+Extent: (-3.558124, 12.982639) - (2.956598, 16.971368)
+Layer SRS WKT:
+GEOGCRS["WGS 84",
+    DATUM["World Geodetic System 1984",
+        ELLIPSOID["WGS 84",6378137,298.257223563,
+            LENGTHUNIT["metre",1]]],
+    PRIMEM["Greenwich",0,
+        ANGLEUNIT["degree",0.0174532925199433]],
+    CS[ellipsoidal,2],
+        AXIS["latitude",north,
+            ORDER[1],
+            ANGLEUNIT["degree",0.0174532925199433]],
+        AXIS["longitude",east,
+            ORDER[2],
+            ANGLEUNIT["degree",0.0174532925199433]],
+    ID["EPSG",4326]]
+Data axis to CRS axis mapping: 2,1
+```
